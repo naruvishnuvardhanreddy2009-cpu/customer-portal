@@ -17,7 +17,59 @@
     </div>
 
     <div class="card">
-        <h2>New Customers</h2>
+        
+<h2>Customer Information</h2>
+
+<button id="addCustomerBtn" type="button">
+    Add Customer
+</button>
+
+<form id="customerForm" hidden>
+
+    <h3>New Customer</h3>
+
+    <input
+        type="text"
+        id="customerName"
+        placeholder="Enter customer name"
+        required
+    >
+
+    <input
+        type="email"
+        id="customerEmail"
+        placeholder="Enter customer email"
+        required
+    >
+
+    <button type="submit">Save Customer</button>
+
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+
+    <tbody id="customerTableBody">
+        <tr>
+            <td>Rahul</td>
+            <td>rahul@gmail.com</td>
+            <td>Active</td>
+        </tr>
+
+        <tr>
+            <td>Priya</td>
+            <td>priya@gmail.com</td>
+            <td>Active</td>
+        </tr>
+    </tbody>
+</table>
+        
         <h3>25</h3>
     </div>
 
